@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "case": "absent-root-licence",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/6e83444ffacecd38b93d1be8381967de84a427f6/LICENSE",
+      "expected": 404,
+      "actual": 404,
+      "bytes": 0,
+      "passed": true
+    },
+    {
+      "case": "per-skill-licence",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/6e83444ffacecd38b93d1be8381967de84a427f6/skills/skill-creator/LICENSE.txt",
+      "expected": 200,
+      "actual": 200,
+      "bytes": 11345,
+      "passed": true
+    },
+    {
+      "case": "stale-install-path",
+      "url": "https://raw.githubusercontent.com/obra/superpowers/22f0b463e7a5e579904dd6211a520321035526f7/.codex/INSTALL.md",
+      "expected": 404,
+      "actual": 404,
+      "bytes": 0,
+      "passed": true
+    },
+    {
+      "case": "current-install-document",
+      "url": "https://raw.githubusercontent.com/obra/superpowers/22f0b463e7a5e579904dd6211a520321035526f7/README.md",
+      "expected": 200,
+      "actual": 200,
+      "bytes": 14847,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

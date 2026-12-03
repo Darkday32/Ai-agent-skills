@@ -1,0 +1,20 @@
+{
+  "full_name": "obra/superpowers",
+  "html_url": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "archived": false,
+  "disabled": false,
+  "pushed_at": "2026-11-28T05:13:56Z",
+  "updated_at": "2026-12-03T16:25:18Z",
+  "default_branch": "main",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "license_path": "LICENSE",
+  "checked_at": "2026-12-03"
+}
