@@ -1,0 +1,9 @@
+# Rights and attribution
+
+Original FaidaFlow material: catalogue commentary, methodology, checklist, demonstration briefs, product strategy and test reports authored for this project. Copyright 2026 FaidaFlow contributors. Original editorial material is licensed under [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt). Original utility scripts in `scripts/` are licensed under [MIT](LICENSES/MIT.txt). Attribute editorial reuse to “FaidaFlow — Skills Every AI Needs”, link to this repository and the licence, and indicate changes. These grants exclude the third-party snapshots described below and do not grant trademark rights. The founder approved this split and public visibility on 3 December 2026. Full texts were obtained from the SPDX licence-list-data project.
+
+Third-party material in `research/evidence/obra--superpowers--*` is an unchanged research snapshot from obra/Superpowers contributors, at the revision in the metadata JSON, under its included MIT licence. It is not FaidaFlow-authored code. Preserve the full upstream copyright and permission notice when redistributing.
+
+The Anthropic skill-creator source snapshot and per-skill licence snapshots are from anthropics/skills, at the revision in its metadata JSON, under the included Apache 2.0 licence. Preserve the licence, attribution and applicable third-party notices. Root-level licence discovery returned 404; that did not establish absence of per-skill licences. These files are research evidence, not endorsed bundle components.
+
+Repository names, brands and trademarks identify sources or proposed demonstrations; they imply no partnership or endorsement. No client media, proprietary business data or third-party executable helper is bundled. A future paid bundle needs a file-by-file bill of materials, notices, dependency review and verified redistribution rights; charging for curation never removes upstream obligations.
